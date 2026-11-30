@@ -88,22 +88,14 @@ status:   "always shipping"
 
 ---
 
-### <samp>❯ telemetry</samp>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Hardy-ik/Hardy-ik/main/github-metrics.svg" width="100%" alt="metrics"/>
-
-</div>
-
----
-
 ### <samp>❯ connect</samp>
 
 <div align="center">
 
 <a href="mailto:hardik.k.1310@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/Hardy-ik"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/hardik-kotawdekar-b22482329/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.instagram.com/hardik_x_o_"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 
 <br/><br/>
 
